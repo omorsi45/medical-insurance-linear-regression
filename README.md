@@ -1,6 +1,12 @@
+<div align="center">
+
 # Medical Insurance Cost Prediction (Linear / Ridge Regression)
 
-Predict medical insurance `charges` using a linear model with feature engineering, cross-validation, and stability checks.
+**Predict medical insurance `charges` using a linear model with feature engineering, cross-validation, and stability checks.**
+
+</div>
+
+---
 
 **Timeline:** May 2025 – Jul 2025
 
